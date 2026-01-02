@@ -1,0 +1,110 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/near/near",
+    "pages/chef/chef",
+    "pages/me/me",
+    "pages/login/login",
+    "pages/mycollection/mycollection"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#efb336",
+    "navigationBarTitleText": "小吃地图",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#B0B0B0",
+    "selectedColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [{
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "pages/images/home.png",
+        "selectedIconPath": "pages/images/home_select.png"
+      },
+      {
+        "pagePath": "pages/near/near",
+        "text": "附近美食",
+        "iconPath": "pages/images/near.png",
+        "selectedIconPath": "pages/images/near_select.png"
+      },
+      {
+        "pagePath": "pages/chef/chef",
+        "text": "星厨联盟",
+        "iconPath": "pages/images/chef.png",
+        "selectedIconPath": "pages/images/chef_select.png"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "我的",
+        "iconPath": "pages/images/me.png",
+        "selectedIconPath": "pages/images/me_select.png"
+      }
+    ]
+  },
+  "subpackages": [{
+      "root": "StorePackage",
+      "name": "StorePacket",
+      "pages": [
+        "myStore/myStore",
+        "storeDetail/storeDetail",
+        "registerStore/registerStore",
+        "addBanner/addBanner",
+        "addCover/addCover",
+        "addGoods/addGoods",
+        "editGoods/editGoods",
+        "goodsDetail/goodsDetail",
+        "editGoods/goodsName/goodsName",
+        "editGoods/goodsPrice/goodsPrice",
+        "editGoods/goodsCuisine/goodsCuisine",
+        "editGoods/coverImg/coverImg",
+        "editGoods/detailImg/detailImg",
+        "addChef/addChef",
+        "editChef/editChef",
+        "chefDetail/chefDetail",
+        "editChef/chefName/chefName",
+        "editChef/chefCuisine/chefCuisine",
+        "editChef/chefImg/chefImg",
+        "editChef/cuisineImg/cuisineImg"
+      ]
+    },
+    {
+      "root": "Adminpackage",
+      "name": "adminpacket",
+      "pages": [
+        "adminHome/adminHome",
+        "storeAuditList/storeAuditList",
+        "storeApprovoedList/storeApprovoedList",
+        "storeAudit/storeAudit",
+        "storeApprovoed/storeApprovoed",
+        "miniApp/miniApp",
+        "addBanner/addBanner",
+        "addCuisine/addCuisine",
+        "addHotCity/addHotCity",
+        "admin/admin",
+        "addAdmin/addAdmin",
+        "goodsScore/goodsScore",
+        "chefScore/chefScore",
+        "storeScore/storeScore",
+        "editStore/editStore"
+      ]
+    }
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "使用地图功能需授权位置信息"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "requiredBackgroundModes": [
+    "location",
+    "audio"
+  ],
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}
