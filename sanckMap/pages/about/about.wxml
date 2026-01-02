@@ -1,0 +1,30 @@
+<!--pages/about/about.wxml-->
+<view class="about_box">
+
+  <view class="about_item">
+    <view class="about_title">关于小吃地图：</view>
+    <view class="about_content"><text class="gray">发布运行：</text>2021年10月</view>
+    <view class="about_content"><text class="gray">软件类型：</text>微信小程序</view>
+    <view class="about_content"><text class="gray">软件运营：</text>开发者自掏腰包</view>
+    <view class="about_content"><text class="gray">服务内容：</text>为用户提供时实显示附近卖小吃的商家，和显示附近的美食店</view>
+  </view>
+
+  <view class="about_item">
+    <view class="about_title">关于开发者：</view>
+    <view class="about_content"><text class="gray">职业：</text>学生</view>
+    <view class="about_content"><text class="gray">简介：</text>一直以来都想以技术创造更方便的生活方式...</view>
+    <view class="about_content"><text style="font-size:11px;color:rgb(74, 216, 45);">【提示】</text><text
+        style="font-size:11px;color:gray;">请关爱每一位野生程序猿</text></view>
+  </view>
+
+</view>
+
+<view class="sponsor_box">
+  <block wx:for="{{sponsor}}" wx:key="_id">
+    <view class="sponsor_title">{{item.title}}</view>
+    <view class="sponsor_intro">{{item.intro}}</view>
+    <view class="wxPay" bindtap="ViewImage">
+      <image src="{{item.wxPay}}" mode="widthFix"></image>
+    </view>
+  </block>
+</view>

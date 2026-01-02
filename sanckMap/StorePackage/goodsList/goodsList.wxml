@@ -1,0 +1,25 @@
+<!--StorePackage/goodsList/goodsList.wxml-->
+<!-- 自定义商品 -->
+<view class="add_box" >
+  <view>自定义商品</view><image src="../image/add.png" bindtap="CustomGoods"></image>
+</view>
+
+<view class="goods_card">
+<text style="font-size: 12px; color:rgb(61, 202, 96); margin-left: 20rpx;">提示：</text><text style="font-size: 12px; color:gray;">如果没有您需要的商品，请联系客服增加</text>
+</view>
+
+<view class="goods_card" wx:for='{{goodsList}}' wx:key="index">
+  <view class="goods_img">
+    <image src="{{item.goodsImg}}"></image>
+  </view>
+  <view class="goods_info">
+    <view class="goods_name">{{index+1}}、商品名：{{item.goods}}</view>
+    <view class="note">说明：点击购物车添加商品</view>
+  </view>
+  <picker mode="multiSelector"  value="{{PriceSelected}}" range="{{PriceList}}" data-id="{{item._id}}" data-name="{{item.goods}}" data-img="{{item.goodsImg}}" bindchange="PriceChange">
+  <view class="shopCart"><image src="../image/shoppingCart.png"></image></view>
+</picker>
+</view>
+
+
+

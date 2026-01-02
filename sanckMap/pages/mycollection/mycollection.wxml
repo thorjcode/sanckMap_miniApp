@@ -1,0 +1,13 @@
+<!--pages/mycollection/mycollection.wxml-->
+<view class="list_box" wx:for="{{ClloctionsList}}" wx:key='_id' data-doc="{{item._id}}" data-id="{{item.CollectionId}}" data-key="{{item.storeType}}"  bindtap="longPress">
+	<view class="item img_box">
+		<image src="../image/shang.png" ></image>
+	</view>
+	<view class="item info_box">
+		<view class="info_item">{{index+1}}、商店名字：{{item.StoreName}}</view>
+		<view class="info_item">商店地址：{{item.AddressName}}</view>
+		<view class="info_item">商店类型：{{item.storeType}}</view>
+		<view class="info_item">收藏时间：{{item.CollectionTime}}</view>
+	</view>
+</view>
+<view class="tips-box" wx:if='{{ClloctionsList.length==0}}'>暂时没有收藏~</view>

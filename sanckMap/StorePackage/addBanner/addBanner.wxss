@@ -1,0 +1,13 @@
+/* StorePackage/addBanner/addBanner.wxss */
+/* 提示框 */
+.list-box{
+  margin: 20rpx 20rpx;
+  border-radius: 15rpx;
+  padding: 25rpx;
+  background-color: #ffffff;
+}
+
+.tips{
+  font-size: 15px;
+  color:rgb(33, 207, 111);
+}
