@@ -1,0 +1,19 @@
+<!--Adminpackage/goodsList/edit/edit.wxml-->
+<view class="edit_box">
+  <view style="color:#42A5F5;" bindtap="close">返回</view>
+  <view class="edit_title">修改商品信息</view>
+    <view class="edit_item" data-id="{{id}}" bindtap="navigateToName">
+      <text style="color: grey;">商品名字：</text><text>{{goods}}</text>
+    </view>
+
+    <view class="cu-form-group" data-id="{{id}}" bindtap="navigateToImg">
+      <view class="grid col-1 grid-square flex-sub">
+        <!-- 预览图片 -->
+        <view class="bg-img">
+          <image src='{{goodsImg}}' mode='aspectFill'></image>
+        </view>
+      </view>
+    </view>
+
+  <view style="font-size: 12px;color:#42A5F5;">【提示】:点击跳转修改</view>
+</view>

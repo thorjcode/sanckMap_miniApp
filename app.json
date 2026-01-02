@@ -1,0 +1,115 @@
+{
+  "pages": [
+    "pages/moveStore/moveStore",
+    "pages/fixedStore/fixedStore",
+    "pages/moveDetail/moveDetail",
+    "pages/fixedDetail/fixedDetail",
+    "pages/notice/notice",
+    "pages/me/me",
+    "pages/about/about",
+    "pages/mycollection/mycollection"
+
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "小吃地图",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#B0B0B0",
+    "selectedColor": "#000000",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/moveStore/moveStore",
+        "text": "在线商家",
+        "iconPath": "pages/image/cart.png",
+        "selectedIconPath": "pages/image/cart_select.png"
+      },
+      {
+        "pagePath": "pages/fixedStore/fixedStore",
+        "text": "附近美食",
+        "iconPath": "pages/image/fixedStore.png",
+        "selectedIconPath": "pages/image/fixedStore_select.png"
+      },
+      {
+        "pagePath": "pages/notice/notice",
+        "text": "消息",
+        "iconPath": "pages/image/notice.png",
+        "selectedIconPath": "pages/image/notice_select.png"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "我的",
+        "iconPath": "pages/image/me.png",
+        "selectedIconPath": "pages/image/me_select.png"
+      }
+    ]
+  },
+  "subpackages": [
+    {
+      "root": "StorePackage",
+      "name": "StorePacket",
+      "pages": [
+        "registerHome/registerHome",
+        "registerMove/registerMove",
+        "registerFixed/registerFixed",
+        "myFixedStore/myFixedStore",
+        "fixedChooseGoods/fixedChooseGoods",
+        "fixedGoodsList/fixedGoodsList",
+        "fixedCustomGoods/fixedCustomGoods",
+        "addBanner/addBanner",
+        "myMoveStore/myMoveStore",
+        "chooseGoods/chooseGoods",
+        "goodsList/goodsList",
+        "customGoods/customGoods"
+      ]
+    },
+    {
+      "root": "Adminpackage",
+      "name": "adminpacket",
+      "pages": [
+          "adminHome/adminHome",
+          "goodsList/goodstList",
+          "goodsList/edit/edit",
+          "goodsList/edit/goodsName/goodsName",
+          "goodsList/edit/goodsImg/goodsImg",
+          "StoreHome/StoreHome",
+          "moveStoreList/moveStoreList",
+          "moveStoreAudit/moveStoreAudit",
+          "moveStoreApprovoed/moveStoreApprovoed",
+          "fixedStoreList/fixedStoreList",
+          "fixedStoreAudit/fixedStoreAudit",
+          "fixedStoreApprovoed/fixedStoreApprovoed",
+          "companyInfo/companyInfo",
+          "Admin/Admin",
+          "addAdmin/addAdmin"
+      ]
+  }
+  ],
+  
+  "usingComponents": {
+    "van-cell-group": "./dist/cell-group/index",
+    "van-divider": "./dist/divider/index",
+    "van-field": "./dist/field/index",
+    "van-notice-bar": "./dist/notice-bar/index",
+    "van-tab": "./dist/tab/index",
+    "van-tabs": "./dist/tabs/index",
+    "van-dropdown-menu": "./dist/dropdown-menu/index",
+    "van-dropdown-item": "./dist/dropdown-item/index"
+},
+
+  "permission": {
+    "scope.userLocation": {
+      "desc": "使用地图功能需授权位置信息"
+    }
+  },
+  "requiredBackgroundModes": [
+    "location",
+    "audio"
+  ],
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

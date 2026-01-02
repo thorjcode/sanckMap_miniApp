@@ -1,0 +1,36 @@
+<!--StorePackage/customGoods/customGoods.wxml-->
+<!-- 添加商品 -->
+<view class="input_box">
+
+<view class="input_title">添加商品</view>
+<view class="input_item">
+  商品：<input type="text" maxlength="30" placeholder="填写商品" value="{{inputGoods}}" data-id="goods" name="goods" bindinput="inputData"></input>
+</view>
+<view class="input_item">
+  价格：<input type="text" maxlength="30" placeholder="填写价格" value="{{inputGoodsPrice}}" data-id="goodsPrice" name="goodsPrice" bindinput="inputData"></input>
+</view>
+
+<!-- 照片上传 -->
+<view class="cu-form-group" style="padding-left:5px;">
+  <view class="grid col-1 grid-square flex-sub">
+    <view class="solids" bindtap="chooseImg" wx:if="{{isChooseImg}}">
+      <text class="iconfont icon_add_img"></text>
+    </view>
+
+    <view class="bg-img" wx:else >
+      <image src='{{goodsImg}}' mode='aspectFill' bindtap="previewImg"></image>
+      <view class="cu-tag bg-red" catchtap="deleteImg">
+        <text class="iconfont icon_x_img"></text>
+      </view>
+    </view>
+
+  </view>
+</view>
+
+<view class="input_button">
+  <!-- 关闭输入框 -->
+  <view class="bg_blue cancle_btn" bindtap="closeInput">取 消</view>
+  <!-- 确认提交 -->
+  <view class="bg_green confirm_btn" data-id="{{id}}" bindtap="confirmSubmit">确认添加</view>
+</view>
+</view>

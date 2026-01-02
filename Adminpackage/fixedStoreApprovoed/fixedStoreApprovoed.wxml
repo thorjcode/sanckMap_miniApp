@@ -1,0 +1,98 @@
+<!--Adminpackage/fixedStoreApprovoed/fixedStoreApprovoed.wxml-->
+<view class="list-box">
+	<view class="desc">提示：以下是已审核的定点商店详情。</view>
+	<view class="desc text-blue" style="color:#ff0080;">如需删除该商店信息,请查看本页面的底部。</view>
+</view>
+
+<!-- 轮播图 -->
+<view class="swiper_box" >
+	<swiper autoplay="true" circular="true">
+  	<block wx:for="{{bannerImg}}" wx:key="key">
+			<swiper-item>
+				<image mode="aspectFit" src="{{item}}"></image>
+			</swiper-item>
+    </block>
+	</swiper>
+</view>
+
+
+	<view class="list-box" wx:for="{{DetialList}}" wx:key='key'>
+		<view class="title">商店信息</view>
+		<view class="desc">姓名：<text class="text-blue">{{item.bossName}}</text></view>
+		<view class="desc" data-phone="{{item.bossPhone}}" bindtap="CallPhone">电话：<text class="text-blue">{{item.bossPhone}}</text></view>
+		<view class="desc">商店名字：<text class="text-blue">{{item.StoreName}}</text></view>
+		<view class="desc">商店简介：<text class="text-blue">{{item.StoreIntro}}</text></view>
+    <view class="desc">商店地址：<text class="text-blue">{{item.AddressName}}</text></view>
+    <view class="desc">详细地址：<text class="text-blue">{{item.Address}}</text></view>
+    <view class="desc">上传时间：<text class="text-blue">{{item.fixedApplyTime}}</text></view>
+		<view class="desc">昵称：<text class="text-blue">{{item.nickName}}</text></view>
+	</view>
+
+
+<view class="list-box">
+  <view class="title">审核信息：</view>
+  <view class="desc">审核人：{{DetialList[0].fixedAuditor}}</view>
+	<view class="desc">审核状态：<text class="text-red">已审核</text></view>
+  <view class="desc">审核时间：{{DetialList[0].fixedAuditTime}}</view>
+</view>
+
+<view class="goods_list">
+  <!-- 商品1 -->
+  <view class="goods_item" wx:for="{{goods1}}" wx:key="index">
+    <view>
+      <image src="{{item.goods1_img[0]}}"></image>
+    </view>
+    <view>商品1：{{item.goods1_name}}</view>
+    <view>价格：{{item.goods1_price}}</view>
+  </view>
+  <!-- 商品2 -->
+  <view class="goods_item" wx:for="{{goods2}}" wx:key="index">
+    <view>
+      <image src="{{item.goods2_img[0]}}"></image>
+    </view>
+    <view>商品2：{{item.goods2_name}}</view>
+    <view>价格：{{item.goods2_price}}</view>
+  </view>
+  <!-- 商品3 -->
+  <view class="goods_item" wx:for="{{goods3}}" wx:key="index">
+    <view>
+      <image src="{{item.goods3_img[0]}}"></image>
+    </view>
+    <view>商品3：{{item.goods3_name}}</view>
+    <view>价格：{{item.goods3_price}}</view>
+  </view>
+
+</view>
+<view class="goods_list">
+  <!-- 商品4 -->
+  <view class="goods_item" wx:for="{{goods4}}" wx:key="index">
+    <view>
+      <image src="{{item.goods4_img[0]}}"></image>
+    </view>
+    <view>商品4：{{item.goods4_name}}</view>
+    <view>价格：{{item.goods4_price}}</view>
+  </view>
+  <!-- 商品5 -->
+  <view class="goods_item" wx:for="{{goods5}}" wx:key="index">
+    <view>
+      <image src="{{item.goods5_img[0]}}"></image>
+    </view>
+    <view>商品5：{{item.goods5_name}}</view>
+    <view>价格：{{item.goods5_price}}</view>
+  </view>
+  <!-- 商品6 -->
+  <view class="goods_item" wx:for="{{goods6}}" wx:key="index">
+    <view>
+      <image src="{{item.goods6_img[0]}}"></image>
+    </view>
+    <view>商品6：{{item.goods6_name}}</view>
+    <view>价格：{{item.goods6_price}}</view>
+  </view>
+</view>
+
+<!-- 按钮 -->
+<view class="padding flex flex-direction">
+	<button class='submitbtn' style="background:#ff0000;" bindtap="deleteshowModal">删除商店</button>
+</view>
+
+

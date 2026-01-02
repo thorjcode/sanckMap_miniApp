@@ -1,0 +1,77 @@
+<!--StorePackage/store/store.wxml-->
+<!-- 公告 -->
+<view class="noticeBar_box">
+  <van-notice-bar class="noticeBar" left-icon="volume-o" color="#181818;" backgroundColor="#ffffff" text="{{merchantsNotice}}" />
+</view>
+
+<view class="list_box">
+  <view class="list_item" wx:for="{{StoreInfo}}" wx:key='index'>
+    <view class="title">我的店铺信息<text style="font-size: 13px;margin-left: 15rpx;">被收藏数：</text><text style="font-size: 13px;color: orange;">{{total}}</text></view>
+    <view class="desc">姓名：{{item.name}}</view>
+    <view class="desc">电话：{{item.phone}}</view>
+    <view class="desc">商店名字：{{item.StoreName}}</view>
+    <view class="desc">商店地址：{{item.Storelocation}}</view>
+    <view class="desc">商店简介：{{item.StoreIntro}}</view>
+    <view class="desc">审核状态：<text class="text-blue">已审核：{{item.publishTime?item.publishTime:''}}</text></view>
+    <view class="desc">商家：<switch data-id="{{item._id}}"  checked="{{switchStatus}}" bindchange="switchStatus"/></view>
+    <view><text style="font-size: 12px; color:rgb(61, 202, 96);">提示：</text><text style="font-size: 12px; color:gray;">点击下面加号即可‘添加/修改’商品</text></view>
+  </view>
+</view>
+<!-- 打开输入框 -->
+<view class="add_box" bindtap="chooseGoods" wx:if="{{!showInput}}">
+  <image src="../image/add.png"></image>
+</view>
+
+<view class="goods_list">
+  <!-- 商品1 -->
+  <view class="goods_item" wx:for="{{goods1}}" wx:key="index">
+    <view>
+      <image src="{{item.goods1_img[0]}}"></image>
+    </view>
+    <view>商品1：{{item.goods1_name}}</view>
+    <view>价格：{{item.goods1_price}}</view>
+  </view>
+  <!-- 商品2 -->
+  <view class="goods_item" wx:for="{{goods2}}" wx:key="index">
+    <view>
+      <image src="{{item.goods2_img[0]}}"></image>
+    </view>
+    <view>商品2：{{item.goods2_name}}</view>
+    <view>价格：{{item.goods2_price}}</view>
+  </view>
+  <!-- 商品3 -->
+  <view class="goods_item" wx:for="{{goods3}}" wx:key="index">
+    <view>
+      <image src="{{item.goods3_img[0]}}"></image>
+    </view>
+    <view>商品3：{{item.goods3_name}}</view>
+    <view>价格：{{item.goods3_price}}</view>
+  </view>
+
+</view>
+<view class="goods_list">
+  <!-- 商品4 -->
+  <view class="goods_item" wx:for="{{goods4}}" wx:key="index">
+    <view>
+      <image src="{{item.goods4_img[0]}}"></image>
+    </view>
+    <view>商品4：{{item.goods4_name}}</view>
+    <view>价格：{{item.goods4_price}}</view>
+  </view>
+  <!-- 商品5 -->
+  <view class="goods_item" wx:for="{{goods5}}" wx:key="index">
+    <view>
+      <image src="{{item.goods5_img[0]}}"></image>
+    </view>
+    <view>商品5：{{item.goods5_name}}</view>
+    <view>价格：{{item.goods5_price}}</view>
+  </view>
+  <!-- 商品6 -->
+  <view class="goods_item" wx:for="{{goods6}}" wx:key="index">
+    <view>
+      <image src="{{item.goods6_img[0]}}"></image>
+    </view>
+    <view>商品6：{{item.goods6_name}}</view>
+    <view>价格：{{item.goods6_price}}</view>
+  </view>
+</view>

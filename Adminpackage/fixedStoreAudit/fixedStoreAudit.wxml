@@ -1,0 +1,23 @@
+<!--Adminpackage/fixedStoreAudit/fixedStoreAudit.wxml-->
+<!-- 待审核详情 -->
+<view>
+	<view class="list-box">
+	<text decode="true" class="tips">【提示】</text>
+	<text decode="true"class="desc">\n 1、请检查上传的内容,如有问题,可拨打商家电话询问 \n 2、如果没有问题，点击“通过审核”,即可。</text>
+	</view>
+	<view class="list-box" wx:for="{{StatusList}}" wx:key='key'>
+		<view class="title">商店信息</view>
+		<view class="desc">姓名：<text class="text-blue">{{item.bossName}}</text></view>
+		<view class="desc" data-phone="{{item.bossPhone}}" bindtap="CallPhone">电话：<text class="text-blue">{{item.bossPhone}}</text></view>
+		<view class="desc">商店名字：<text class="text-blue">{{item.StoreName}}</text></view>
+		<view class="desc">商店简介：<text class="text-blue">{{item.StoreIntro}}</text></view>
+		<view class="desc">商店地址：<text class="text-blue">{{item.AddressName}}</text></view>
+		<view class="desc">详细地址：<text class="text-blue">{{item.Address}}</text></view>
+		<view class="desc">上传时间：<text class="text-blue">{{item.fixedApplyTime}}</text></view>
+		<view class="desc">昵称：<text class="text-blue">{{item.nickName}}</text></view>
+	</view>
+	<view class="padding flex flex-direction">
+		<button type="primary" bindtap="DoPublishing">通过审核</button>
+		<button class='submitbtn' style="background:#ff0000;" bindtap="deleteshowModal">直接删除</button>
+	</view>
+</view>

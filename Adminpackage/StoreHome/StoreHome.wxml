@@ -1,0 +1,13 @@
+<!--Adminpackage/StoreHome/StoreHome.wxml-->
+<view class="select-box">
+	<!-- 移动商店管理 -->
+	<view data-url="../moveStoreList/moveStoreList"  bindtap="Navigate">
+		<image src="../images/moveStore.png"></image>
+	</view>
+
+	<!-- 定点商店管理 -->
+	<view data-url="../fixedStoreList/fixedStoreList" bindtap="Navigate">
+		<image src="../images/fixeStore.png"></image>
+	</view>
+
+</view>

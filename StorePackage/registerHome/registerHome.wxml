@@ -1,0 +1,13 @@
+<!--StorePackage/registerHome/registerHome.wxml-->
+<view class="select-box">
+	<!-- 移动商店管理 -->
+	<view bindtap="NavigateMove">
+		<image src="../image/moveStore.png"></image>
+	</view>
+
+	<!-- 定点商店管理 -->
+	<view bindtap="NavigateFixed">
+		<image src="../image/fixeStore.png"></image>
+	</view>
+
+</view>

@@ -1,0 +1,26 @@
+<!--Adminpackage/adminHome/adminHome.wxml-->
+<view class="select-box">
+	<!-- 商店管理 -->
+	<view data-url="../StoreHome/StoreHome" bindtap="Navigate">
+		<image src="../images/store.png"></image>
+	</view>
+
+	<!-- 商品管理 -->
+	<view data-url="../goodsList/goodstList" bindtap="Navigate">
+		<image src="../images/goods.png"></image>
+	</view>
+
+</view>
+
+<view class="select-box" wx:if='{{superAdmin}}'>
+	<!-- 公告信息 -->
+	<view data-url="../companyInfo/companyInfo" bindtap="Navigate">
+		<image src="../images/notice.png"></image>
+	</view>
+
+	<!-- 设置管理员 -->
+	<view data-url="../Admin/Admin" bindtap="Navigate">
+		<image src="../images/admin.png"></image>
+	</view>
+</view>
+<view class="bottom_nav_box">后台管理系统</view>

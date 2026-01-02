@@ -1,0 +1,86 @@
+<!--pages/moveDetail/moveDetail.wxml-->
+<!-- 店铺信息 -->
+<view class="list_box">
+  <view class="list_item">
+    <view class="title">
+      <image src="../image/shang.png"></image><text>店铺信息</text><text
+        style="font-size: 13px;margin-left: 15rpx;">收藏数：</text><text
+        style="font-size: 13px;color: orange;">{{total}}</text>
+    </view>
+    <block wx:for="{{StoreInfo}}" wx:key='index'>
+      <view class="desc">电话：{{item.bossPhone}}</view>
+      <view class="desc">商店名字：{{item.StoreName}}</view>
+      <view class="desc">商店简介：{{item.StoreIntro}}</view>
+      <view class="desc">商店地址：{{item.Storelocation}}</view>
+    </block>
+  </view>
+</view>
+
+<!-- 商品列表 -->
+<view class="goods_list">
+  <!-- 商品1 -->
+  <view class="goods_item" wx:for="{{goods1}}" wx:key="index">
+    <view>
+      <image src="{{item.goods1_img[0]}}"></image>
+    </view>
+    <view>商品1：{{item.goods1_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods1_price}}</text></view>
+  </view>
+  <!-- 商品2 -->
+  <view class="goods_item" wx:for="{{goods2}}" wx:key="index">
+    <view>
+      <image src="{{item.goods2_img[0]}}"></image>
+    </view>
+    <view>商品2：{{item.goods2_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods2_price}}</text></view>
+  </view>
+  <!-- 商品3 -->
+  <view class="goods_item" wx:for="{{goods3}}" wx:key="index">
+    <view>
+      <image src="{{item.goods3_img[0]}}"></image>
+    </view>
+    <view>商品3：{{item.goods3_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods3_price}}</text></view>
+  </view>
+
+</view>
+<view class="goods_list">
+  <!-- 商品4 -->
+  <view class="goods_item" wx:for="{{goods4}}" wx:key="index">
+    <view>
+      <image src="{{item.goods4_img[0]}}"></image>
+    </view>
+    <view>商品4：{{item.goods4_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods4_price}}</text></view>
+  </view>
+  <!-- 商品5 -->
+  <view class="goods_item" wx:for="{{goods5}}" wx:key="index">
+    <view>
+      <image src="{{item.goods5_img[0]}}"></image>
+    </view>
+    <view>商品5：{{item.goods5_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods5_price}}</text></view>
+  </view>
+  <!-- 商品6 -->
+  <view class="goods_item" wx:for="{{goods6}}" wx:key="index">
+    <view>
+      <image src="{{item.goods6_img[0]}}"></image>
+    </view>
+    <view>商品6：{{item.goods6_name}}</view>
+    <view>价格：<text class="text-color">{{item.goods6_price}}</text></view>
+  </view>
+</view>
+
+<!-- /* 底部导航栏 */ -->
+<view class="footer_nav">
+    <view class="footer_left">
+      <view class="footer_item" bindtap="collection">
+        <image src="../image/{{hasCollection?'collection_2':'collection_1'}}.png"></image>
+        <view>收藏</view>
+      </view>
+    </view>
+    <block wx:for="{{StoreInfo}}" wx:key="index">
+    <view class="footer_right" data-phone="{{item.bossPhone}}" data-remark="{{item.StoreName}}"
+      bindtap="openActionSheet">提前预约</view>
+  </block>
+</view>
